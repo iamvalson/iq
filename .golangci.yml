@@ -1,0 +1,22 @@
+version: "2"
+linters:
+  enable:
+    - bodyclose
+    - errorlint
+    - misspell
+    - noctx
+    - unconvert
+    - unparam
+  exclusions:
+    rules:
+      # Error text is shown to the learner as a sentence.
+      - linters: [staticcheck]
+        text: "ST1005"
+      # A browser or editor must stay open after IQ closes.
+      - path: cmd/iq/main\.go
+        linters: [noctx]
+        text: "exec.Command must not be called"
+      - path: _test\.go
+        linters: [errcheck, noctx]
+formatters:
+  enable: [gofmt]

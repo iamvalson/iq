@@ -1,0 +1,26 @@
+# Built programs
+/iq
+*.exe
+/dist/
+*.test
+coverage.out
+
+# Personal files. IQ keeps yours in ~/.iq, never here. These lines are a second
+# line of defence in case one is copied in by mistake.
+.iq/
+.env
+.env.*
+*.pem
+*.key
+*.pdf
+resume*
+linkedin*
+profile.json
+notes.md
+
+# Editors and systems
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
